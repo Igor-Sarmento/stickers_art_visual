@@ -1,0 +1,29 @@
+@charset "utf-8";
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap');
+
+:root {
+    --cor1: #F2059F;
+    --cor2: #05C7F2;
+    --cor3: #B7D93D;
+    --cor4: #F2B90C;
+    --cor5: #F24E29;
+    --cor6: #35363A;
+    --cor7: #000000;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body, html {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    
+    font: normal normal 18px/1.5 "DM Serif Text", serif;
+    
+    background-color: white;
+}
